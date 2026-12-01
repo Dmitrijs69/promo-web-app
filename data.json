@@ -17,14 +17,6 @@
     },
     {
         "brand": "Магазин",
-        "title": "Чёрная пятница в Яндекс 360! Скидка 75% на 2 ТБ",
-        "description": "Акция от рекламодателя",
-        "code": "ADMBF360",
-        "discount": "Скидка",
-        "link": ""
-    },
-    {
-        "brand": "Магазин",
         "title": "Скидка +20% на Kaspersky Premium, Standart и Plus",
         "description": "Акция от рекламодателя",
         "code": "blackfriday20",
@@ -44,14 +36,6 @@
         "title": "Скидка 20% на первые 3 месяца от Яндекс 360 для бизнеса",
         "description": "Акция от рекламодателя",
         "code": "admyabusiness360",
-        "discount": "Скидка",
-        "link": ""
-    },
-    {
-        "brand": "Магазин",
-        "title": "Скидка 40% на годовые тарифы Яндекс 360.",
-        "description": "Акция от рекламодателя",
-        "code": "BFADM",
         "discount": "Скидка",
         "link": ""
     },
