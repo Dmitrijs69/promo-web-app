@@ -41,14 +41,6 @@
     },
     {
         "brand": "Магазин",
-        "title": "Скидка +20% на Kaspersky Premium, Standart и Plus",
-        "description": "Акция от рекламодателя",
-        "code": "blackfriday20",
-        "discount": "Скидка",
-        "link": ""
-    },
-    {
-        "brand": "Магазин",
         "title": "Скидка 30% на первые 3 месяца от Яндекс 360 для бизнеса.",
         "description": "Акция от рекламодателя",
         "code": "admbusiness360",
